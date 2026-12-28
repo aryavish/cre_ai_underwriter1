@@ -1,8 +1,6 @@
 # Hotel underwriting
 
-Reads a hotel offering memorandum PDF and writes an underwriting report.
-
-The only live path is autocalc from the memorandum, then the three auditors, then the senior writer, then the final report. There is no page classification, OCR, or table extraction. Year 1 NOI is optional.
+Reads a hotel offering memorandum PDF and generates an analysis and writes an underwriting report.
 
 ## Architecture
 
@@ -18,9 +16,13 @@ Every model call goes through `src/llm_client.py`: a pydantic-ai `GoogleModel`, 
 
 Python snippets run in the Docker container `sandbox` from the image `python-sandbox:latest`. The container has no network and no host mounts. Snippets receive `pd`, `np`, `compute_seasonal_tables`, and earlier stored results. They do not receive extracted tables.
 
+`config.py` holds model names, token rates, prompt paths, and the NOI horizon.
+
+## Prompts
+
 Prompts in this repo are currently hidden by author.
 
-`config.py` holds model names, token rates, prompt paths, and the NOI horizon.
+
 
 ## Setup
 
