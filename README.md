@@ -20,7 +20,7 @@ Python snippets run in the Docker container `sandbox` from the image `python-san
 
 ## Prompts
 
-Prompts in this repo are currently hidden by author.
+The prompts provided in this repository are intended for research, educational, and illustrative purposes. They were developed and evaluated using specific LLM architectures, model versions, and experimental conditions. Results may vary across model providers, model versions, inference parameters, and source documents. Given the probabilistic nature of LLMs, identical prompts may produce materially different outputs. Users should independently verify all generated calculations, assumptions, and analytical conclusions before relying on them for investment decisions.
 
 
 
